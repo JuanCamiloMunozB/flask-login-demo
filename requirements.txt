@@ -1,0 +1,8 @@
+flask
+flask_bcrypt
+flask_login
+flask_migrate
+flask_sqlalchemy
+flask_wtf
+psycopg2-binary
+python-dotenv
